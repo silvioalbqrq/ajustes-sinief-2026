@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="t">
 <title id="t">Ajustes SINIEF em Foco</title>
-<rect width="64" height="64" rx="14" fill="#1d4ed8"/>
+<rect width="64" height="64" rx="14" fill="#123D2C"/>
 <path d="M22 8h16l10 10v38H22z" fill="#fff"/>
-<path d="M38 8v10h10z" fill="#93c5fd"/>
-<rect x="28" y="25" width="16" height="3.5" rx="1.75" fill="#1d4ed8"/>
-<rect x="28" y="32.5" width="16" height="3.5" rx="1.75" fill="#93c5fd"/>
-<rect x="28" y="40" width="10" height="3.5" rx="1.75" fill="#93c5fd"/>
-<circle cx="46" cy="46" r="10" fill="#16a34a" stroke="#fff" stroke-width="3"/>
+<path d="M38 8v10h10z" fill="#A7C4B5"/>
+<rect x="28" y="25" width="16" height="3.5" rx="1.75" fill="#123D2C"/>
+<rect x="28" y="32.5" width="16" height="3.5" rx="1.75" fill="#8AA895"/>
+<rect x="28" y="40" width="10" height="3.5" rx="1.75" fill="#8AA895"/>
+<circle cx="46" cy="46" r="10" fill="#9B2D23" stroke="#fff" stroke-width="3"/>
 <path d="m41.5 46 3.2 3.2L51 42.8" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>
